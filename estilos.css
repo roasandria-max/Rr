@@ -1,0 +1,12 @@
+body {
+	background-color: #D4FFFB;
+	margin: 0;
+}
+@font-face {
+	font-family: 'roboto condensado';
+	src: url('https://fonts.google.com/share?selection.family=Roboto+Condensed:ital,wght@0,100..900;1,100..900') format('wof2');
+}
+body{
+	color: #F05C26;
+	font-family: 'roboto condensado', sans-serif;
+}
